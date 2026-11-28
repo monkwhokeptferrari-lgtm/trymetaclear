@@ -58,7 +58,7 @@
           "https://trymetaclear.com/blog/images/trymetaclear-scan-results.png"
         ],
         "datePublished": "2026-11-11",
-        "dateModified": "2026-11-11",
+        "dateModified": "2026-11-28",
         "keywords": ["Remove AI Label", "Instagram AI Info", "C2PA Content Credentials", "EXIF Data", "Photoshop Generative Fill", "Image Privacy", "TryMetaClear"],
         "citation": [
           "https://about.fb.com/news/2024/02/labeling-ai-generated-images-on-facebook-instagram-and-threads/",
@@ -99,27 +99,50 @@
           {
             "@type": "Question",
             "name": "Why did my real photo get flagged with an AI label on Instagram?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Because the file said AI was involved. Photoshop, Lightroom and many phone gallery apps write a C2PA or IPTC tag when you use an AI feature such as generative fill, object removal or AI background removal. Instagram reads that tag when you upload and labels the post, even when almost all of the photo is a real camera capture." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because the file said AI was involved. Photoshop, Lightroom and many phone gallery apps write a C2PA or IPTC tag when you use an AI feature such as generative fill, object removal or AI background removal. Instagram reads that tag when you upload and labels the post, even when almost all of the photo is a real camera capture."
+            }
           },
           {
             "@type": "Question",
             "name": "Will stripping metadata reduce my photo's visual quality?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. TryMetaClear removes EXIF, IPTC, XMP and C2PA metadata without re-encoding the image, so resolution, colour and sharpness stay exactly the same." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. TryMetaClear removes EXIF, IPTC, XMP and C2PA metadata without re-encoding the image, so resolution, colour and sharpness stay exactly the same."
+            }
           },
           {
             "@type": "Question",
             "name": "Is my photo uploaded or stored on your servers?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Your photo is sent over an encrypted connection to our server, saved briefly as a temporary file while it's cleaned, and deleted straight afterwards. We don't keep it, share it or use it to train AI models. The details are in our privacy policy." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your photo is sent over an encrypted connection to our server, saved briefly as a temporary file while it's cleaned, and deleted straight afterwards. We don't keep it, share it or use it to train AI models. The details are in our privacy policy."
+            }
           },
           {
             "@type": "Question",
             "name": "What can an AI metadata remover NOT remove?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Anything in the pixels. That includes invisible watermarks such as Google's SynthID and anything a visual AI detector picks up from the image itself. It also can't change labels on posts that are already published." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Anything in the pixels. That includes invisible watermarks such as Google's SynthID and anything a visual AI detector picks up from the image itself. It also can't change labels on posts that are already published."
+            }
           },
           {
             "@type": "Question",
             "name": "What image file formats are supported?",
-            "acceptedAnswer": { "@type": "Answer", "text": "JPG/JPEG, PNG, WebP and HEIC, up to 100 MB per file." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "JPG/JPEG, PNG, WebP and HEIC, up to 100 MB per file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there an AI info tag remover for Instagram?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No tool can remove the AI info tag from a post that's already live. What you can remove is the metadata that triggers it: clean the file with TryMetaClear before you upload. Do this for real photos with small AI edits; keep the label on images AI made."
+            }
           }
         ]
       }
@@ -324,6 +347,9 @@
 
         <h3>Q5: What image file formats are supported?</h3>
         <p>JPG/JPEG, PNG, WebP and HEIC, up to 100 MB per file.</p>
+
+        <h3>Q6: Is there an AI info tag remover for Instagram?</h3>
+        <p>No tool can remove the AI info tag from a post that's already live. What you can remove is the metadata that triggers it: clean the file with TryMetaClear before you upload. Do this for real photos with small AI edits; keep the label on images AI made.</p>
 
         <h2 id="take-control">Before You Post Your Next Edit</h2>
         <p>Maya didn't need to explain her photo to anyone. She needed to know that her editing app had left a note inside the file, and that Instagram reads it. Check your files before you post, clean the ones where AI only helped with an edit, and leave the label on the ones AI actually made.</p>

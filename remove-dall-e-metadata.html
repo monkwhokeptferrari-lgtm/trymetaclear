@@ -11,7 +11,7 @@
   })(window,document,'script','dataLayer','GTM-PXHMQC7T');</script>
   <!-- End Google Tag Manager -->
 
-  <title>Remove DALL-E &amp; ChatGPT Image Metadata (C2PA) | TryMetaClear</title>
+  <title>Remove ChatGPT &amp; DALL-E Image Metadata | TryMetaClear</title>
   <meta name="description" content="See and remove the C2PA Content Credentials that DALL-E 3 and ChatGPT add to generated images. Free, no sign-up, and the pixels are never re-encoded.">
   <link rel="canonical" href="https://trymetaclear.com/remove-dall-e-metadata">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -62,28 +62,51 @@
         "mainEntity": [
           {
             "@type": "Question",
+            "name": "How do I remove ChatGPT metadata from an image?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Upload the image you downloaded from ChatGPT to this page and click Remove Metadata & Download. The C2PA manifest and other metadata OpenAI adds are removed, and the picture stays exactly the same."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "What metadata do DALL-E and ChatGPT add to images?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Images from DALL-E 3 and ChatGPT's image generation carry a C2PA Content Credentials manifest. It names OpenAI as the signer, records that the image was created by an AI model, and is protected by a cryptographic signature. The file may also carry an IPTC digital source type of trainedAlgorithmicMedia, which is the standard label for AI-generated media." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Images from DALL-E 3 and ChatGPT's image generation carry a C2PA Content Credentials manifest. It names OpenAI as the signer, records that the image was created by an AI model, and is protected by a cryptographic signature. The file may also carry an IPTC digital source type of trainedAlgorithmicMedia, which is the standard label for AI-generated media."
+            }
           },
           {
             "@type": "Question",
             "name": "Does DALL-E save my prompt inside the image file?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Usually not. OpenAI's manifest describes how the image was made, not what you typed. If you find prompt text in a file, another app or editor most likely added it. Scan the file above to see exactly which fields it contains." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usually not. OpenAI's manifest describes how the image was made, not what you typed. If you find prompt text in a file, another app or editor most likely added it. Scan the file above to see exactly which fields it contains."
+            }
           },
           {
             "@type": "Question",
             "name": "Will removing the metadata change how the image looks?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. Only the metadata blocks are removed. The pixel data is copied as-is and never re-compressed, so resolution, colors and file format stay the same." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Only the metadata blocks are removed. The pixel data is copied as-is and never re-compressed, so resolution, colors and file format stay the same."
+            }
           },
           {
             "@type": "Question",
             "name": "Does this remove every sign that an image was made with AI?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. TryMetaClear removes metadata stored in the file. It does not change the pixels, so it does not affect invisible watermarks, fingerprint matching, or visual AI detectors." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. TryMetaClear removes metadata stored in the file. It does not change the pixels, so it does not affect invisible watermarks, fingerprint matching, or visual AI detectors."
+            }
           },
           {
             "@type": "Question",
             "name": "Is my uploaded image stored anywhere?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No copy is kept. The file is saved briefly as a temporary file on our server and deleted as soon as the cleaned version is sent back to you." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No copy is kept. The file is saved briefly as a temporary file on our server and deleted as soon as the cleaned version is sent back to you."
+            }
           }
         ]
       }
@@ -267,7 +290,7 @@
 
     <!-- How to -->
     <section class="bg-white p-8 rounded-3xl border border-slate-200 space-y-4">
-      <h2 class="text-2xl font-extrabold text-brand-900">How to remove DALL-E metadata</h2>
+      <h2 class="text-2xl font-extrabold text-brand-900">How to remove ChatGPT and DALL-E metadata from an image</h2>
       <ol class="space-y-3 list-decimal list-inside text-sm text-slate-600 leading-relaxed">
         <li><strong class="text-brand-900">Upload the image.</strong> Drop the PNG, JPG or WebP you downloaded from ChatGPT or the OpenAI API into the box above.</li>
         <li><strong class="text-brand-900">Review the scan.</strong> Fields that point to AI generation, such as the C2PA manifest and digital source type, are tagged so you can see them at a glance.</li>
@@ -295,6 +318,10 @@
     <section class="space-y-4">
       <h2 class="text-2xl font-extrabold text-brand-900">DALL-E &amp; ChatGPT metadata FAQ</h2>
       <div class="space-y-3">
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 text-sm">
+          <h3 class="font-bold text-brand-900 mb-1">How do I remove ChatGPT metadata from an image?</h3>
+          <p class="text-slate-600">Upload the image you downloaded from ChatGPT to this page and click Remove Metadata &amp; Download. The C2PA manifest and other metadata OpenAI adds are removed, and the picture stays exactly the same.</p>
+        </div>
         <div class="bg-white p-5 rounded-2xl border border-slate-200 text-sm">
           <h3 class="font-bold text-brand-900 mb-1">What metadata do DALL-E and ChatGPT add to images?</h3>
           <p class="text-slate-600">Images from DALL-E 3 and ChatGPT's image generation carry a C2PA Content Credentials manifest. It names OpenAI as the signer, records that the image was created by an AI model, and is protected by a cryptographic signature. The file may also carry an IPTC digital source type of trainedAlgorithmicMedia, which is the standard label for AI-generated media.</p>
