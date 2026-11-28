@@ -58,7 +58,7 @@
           "https://trymetaclear.com/blog/images/trymetaclear-scan-results.png"
         ],
         "datePublished": "2026-11-27",
-        "dateModified": "2026-11-27",
+        "dateModified": "2026-11-28",
         "keywords": ["Remove Metadata", "EXIF Data", "GPS Location", "Image Privacy", "C2PA Content Credentials", "iPhone", "Android"],
         "about": [
           { "@type": "Thing", "name": "Image metadata" },
@@ -118,6 +118,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Clean the photo with a metadata remover before sending, or turn off Location in your phone's share options. Messaging apps often strip some data from compressed photos, but files sent as documents can keep all of it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does WhatsApp remove metadata from photos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mostly, when you send a photo normally: WhatsApp compresses it and drops most metadata, including the location. If you send it as a document, the original file goes through with its metadata intact. To be sure, clean the photo before sending."
             }
           },
           {
@@ -197,7 +205,7 @@
           <span aria-hidden="true">·</span>
           <time datetime="2026-11-27">November 27, 2026</time>
           <span aria-hidden="true">·</span>
-          <span>7 min read</span>
+          <span>8 min read</span>
         </div>
         <ul class="flex flex-wrap gap-2" aria-label="Tags">
           <li><a href="/blog/?tag=Remove%20Metadata" class="inline-block text-xs font-semibold bg-brand-50 text-brand-700 border border-brand-100 px-3 py-1 rounded-full hover:bg-brand-100">Remove Metadata</a></li>
@@ -226,6 +234,7 @@
             <li><a href="#should-you-remove-it" class="text-brand-600 font-semibold hover:underline">Should you remove metadata from photos?</a></li>
             <li><a href="#remove-online" class="text-brand-600 font-semibold hover:underline">How to remove metadata online (3 steps)</a></li>
             <li><a href="#remove-on-mobile" class="text-brand-600 font-semibold hover:underline">How to remove metadata on iPhone and Android</a></li>
+            <li><a href="#remove-on-windows-mac" class="text-brand-600 font-semibold hover:underline">How to remove metadata on Windows and Mac</a></li>
             <li><a href="#turn-off-metadata" class="text-brand-600 font-semibold hover:underline">How to turn off metadata on your camera</a></li>
             <li><a href="#screenshots" class="text-brand-600 font-semibold hover:underline">Does screenshotting remove metadata?</a></li>
             <li><a href="#pdf-and-word" class="text-brand-600 font-semibold hover:underline">Metadata in PDFs and Word files</a></li>
@@ -282,6 +291,7 @@
           <li>Tap <strong>Options</strong> at the top of the share sheet.</li>
           <li>Turn off <strong>Location</strong>. When sending as a file, you can also turn off <strong>All Photos Data</strong>.</li>
         </ol>
+        <p>To remove the location from a photo you've already saved, open it, swipe up or tap <strong>Info</strong>, tap <strong>Adjust Location</strong>, then <strong>No Location</strong>. Apple explains both methods in its guide to <a href="https://support.apple.com/guide/personal-safety/manage-location-metadata-in-photos-ips0d7a5df82/web" rel="noopener" target="_blank">managing location metadata in Photos</a>.</p>
 
         <h3>On Android</h3>
         <ul>
@@ -289,6 +299,23 @@
           <li><strong>Samsung Gallery:</strong> recent Samsung phones show a <strong>Remove location data</strong> option when you share.</li>
         </ul>
         <p>These settings mainly remove location. They don't remove C2PA credentials or AI edit tags. For a full clean on your phone, use <a href="/">TryMetaClear</a> in Safari or Chrome.</p>
+
+        <h2 id="remove-on-windows-mac">How to Remove Metadata on Windows and Mac</h2>
+
+        <h3>On Windows 10 and 11</h3>
+        <ol>
+          <li>Right-click the photo and choose <strong>Properties</strong>.</li>
+          <li>Open the <strong>Details</strong> tab and click <strong>Remove Properties and Personal Information</strong>.</li>
+          <li>Choose <strong>Create a copy with all possible properties removed</strong> and click <strong>OK</strong>.</li>
+        </ol>
+        <p>This works best on JPG files. Users report that Windows sometimes leaves a few fields behind, and it doesn't remove C2PA credentials or AI tags.</p>
+
+        <h3>On Mac</h3>
+        <ul>
+          <li><strong>Preview:</strong> open the photo, choose Tools &gt; <strong>Show Inspector</strong>, open the GPS (location) tab and click <strong>Remove Location Info</strong>. To check a photo first, use Tools &gt; Show Location Info, as in Apple's guide to <a href="https://support.apple.com/guide/preview/see-where-a-photo-was-taken-prvw19865/mac" rel="noopener" target="_blank">seeing where a photo was taken</a>.</li>
+          <li><strong>Photos app:</strong> when you export (File &gt; Export), untick <strong>Location Information</strong>.</li>
+        </ul>
+        <p>Both mainly remove location. For a full clean of EXIF, IPTC, XMP, C2PA and AI tags on any computer, use <a href="/">TryMetaClear</a>.</p>
 
         <h2 id="turn-off-metadata">How to Turn Off Metadata on Your Camera</h2>
         <p>You can stop your phone saving the location in new photos:</p>
@@ -311,7 +338,7 @@
         <p>Documents carry metadata too: author name, software, dates and edit history.</p>
         <ul>
           <li><strong>PDF:</strong> the free <a href="/remove-pdf-metadata">PDF Metadata Remover</a> cleans it online, and the file never leaves your browser.</li>
-          <li><strong>Word:</strong> go to File &gt; Info &gt; Check for Issues &gt; <strong>Inspect Document</strong>, then click <strong>Remove All</strong> next to "Document Properties and Personal Information".</li>
+          <li><strong>Word:</strong> go to File &gt; Info &gt; Check for Issues &gt; <strong>Inspect Document</strong>, then click <strong>Remove All</strong> next to "Document Properties and Personal Information". Microsoft's guide covers <a href="https://support.microsoft.com/en-us/office/collab-files/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks" rel="noopener" target="_blank">the Document Inspector</a> in full.</li>
         </ul>
 
         <h2 id="faq">Frequently Asked Questions</h2>
@@ -325,10 +352,13 @@
         <h3>Q3: How can I send pictures without metadata?</h3>
         <p>Clean the photo with a metadata remover before sending, or turn off Location in your phone's share options. Messaging apps often strip some data from compressed photos, but files sent as documents can keep all of it.</p>
 
-        <h3>Q4: What is the best metadata remover?</h3>
+        <h3>Q4: Does WhatsApp remove metadata from photos?</h3>
+        <p>Mostly, when you send a photo normally: WhatsApp compresses it and drops most metadata, including the location. If you send it as a document, the original file goes through with its metadata intact. To be sure, clean the photo before sending.</p>
+
+        <h3>Q5: What is the best metadata remover?</h3>
         <p>For most people, an online tool like TryMetaClear is fastest: it works on any device, handles JPG, PNG, WebP and HEIC, and removes AI tags and C2PA as well as EXIF and GPS. ExifTool is a free option for technical users comfortable with the command line.</p>
 
-        <h3>Q5: Can removing metadata delete watermarks like Google SynthID?</h3>
+        <h3>Q6: Can removing metadata delete watermarks like Google SynthID?</h3>
         <p>No. SynthID is hidden in the pixels themselves, not in the metadata, so metadata tools can't remove it without changing the picture.</p>
 
         <h2 id="clean-your-images">Clean Your Images Before You Share</h2>
