@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://trymetaclear.com/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://trymetaclear.com/remove-ai-metadata-from-image</loc>
@@ -29,6 +29,10 @@
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
+    <loc>https://trymetaclear.com/remove-metadata-from-raw-photos</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://trymetaclear.com/ai-pdf-detector</loc>
     <lastmod>2026-11-19</lastmod>
   </url>
@@ -46,7 +50,7 @@
   </url>
   <url>
     <loc>https://trymetaclear.com/privacy</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://trymetaclear.com/terms</loc>
