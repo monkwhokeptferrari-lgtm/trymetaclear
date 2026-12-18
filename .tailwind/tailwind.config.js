@@ -1,6 +1,7 @@
 // Main site palette (all pages except the video page and the hidden Gemini page).
 // Values are copied from the pages' former inline `tailwind.config` blocks.
 module.exports = {
+  future: { hoverOnlyWhenSupported: true }, // hover styles only on devices with a real hover (not touch)
   content: ['../*.html', '../blog/**/*.html', '../clean-download.js'],
   theme: {
     extend: {
