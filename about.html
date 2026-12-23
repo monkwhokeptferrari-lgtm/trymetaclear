@@ -12,7 +12,7 @@
   <!-- End Google Tag Manager -->
 
   <title>About TryMetaClear | Free AI Metadata &amp; C2PA Remover</title>
-  <meta name="description" content="Who builds TryMetaClear, how the metadata remover works, what it can and cannot remove, and how to get in touch.">
+  <meta name="description" content="Who builds TryMetaClear, the free tools it offers for images, videos, PDFs and RAW photos, how they work, what they cannot remove, and how to get in touch.">
   <link rel="canonical" href="https://trymetaclear.com/about">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
@@ -21,7 +21,7 @@
   <meta property="og:site_name" content="TryMetaClear">
   <meta property="og:url" content="https://trymetaclear.com/about">
   <meta property="og:title" content="About TryMetaClear | Free AI Metadata &amp; C2PA Remover">
-  <meta property="og:description" content="Who builds TryMetaClear, how the metadata remover works, what it can and cannot remove, and how to get in touch.">
+  <meta property="og:description" content="Who builds TryMetaClear, the free tools it offers for images, videos, PDFs and RAW photos, how they work, what they cannot remove, and how to get in touch.">
   <meta property="og:image" content="https://trymetaclear.com/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -34,6 +34,7 @@
         "@type": "AboutPage",
         "url": "https://trymetaclear.com/about",
         "name": "About TryMetaClear",
+        "description": "About TryMetaClear: free tools to see and remove hidden metadata from images, videos, PDFs and camera RAW photos, built by Mayank Gupta.",
         "about": { "@id": "https://trymetaclear.com/#organization" },
         "mainEntity": { "@id": "https://trymetaclear.com/about#mayank-gupta" }
       },
@@ -51,6 +52,7 @@
         "@id": "https://trymetaclear.com/#organization",
         "name": "TryMetaClear",
         "url": "https://trymetaclear.com/",
+        "description": "TryMetaClear makes free online tools to see and remove hidden file metadata: an AI metadata and EXIF remover for JPG, PNG, WebP and HEIC images, a video AI metadata remover for MP4, MOV and WebM, a RAW photo metadata remover for CR2, CR3, NEF, ARW, RAF, RW2 and DNG files, a PDF metadata remover, and AI PDF and AI resume detectors.",
         "sameAs": ["https://www.instagram.com/trymetaclear/"],
         "logo": "https://trymetaclear.com/logo.png",
         "email": "support@trymetaclear.com",
@@ -80,8 +82,20 @@
     <article class="space-y-8">
       <div>
         <h1 class="text-3xl font-extrabold text-brand-900 mb-2">About TryMetaClear</h1>
-        <p class="text-sm text-slate-600 leading-relaxed">TryMetaClear is a free tool for seeing and removing the hidden information inside image and video files: camera details, GPS location, editing history, AI prompts and C2PA Content Credentials.</p>
+        <p class="text-sm text-slate-600 leading-relaxed">TryMetaClear is a free set of tools for seeing and removing the hidden information inside your files: images, videos, PDFs and camera RAW photos. That includes camera details, GPS location, author names, editing history, AI prompts and C2PA Content Credentials.</p>
       </div>
+
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-brand-900">What TryMetaClear does</h2>
+        <ul class="list-disc list-inside text-sm text-slate-600 leading-relaxed space-y-1">
+          <li><a href="/" class="text-brand-600 font-semibold hover:underline">AI Metadata &amp; EXIF Remover</a>: scan and clean JPG, PNG, WebP and HEIC images, including GPS, AI tags and C2PA.</li>
+          <li><a href="/remove-video-ai-metadata" class="text-brand-600 font-semibold hover:underline">Video AI Metadata Remover</a>: clean MP4, MOV and WebM videos without re-encoding.</li>
+          <li><a href="/remove-metadata-from-raw-photos" class="text-brand-600 font-semibold hover:underline">RAW Photo Metadata Remover</a>: remove location, dates, owner and serial numbers from CR2, CR3, NEF, ARW, RAF, RW2 and DNG files, keeping them editable.</li>
+          <li><a href="/remove-pdf-metadata" class="text-brand-600 font-semibold hover:underline">PDF Metadata Remover</a>: remove the author, software, dates and edit history from PDFs.</li>
+          <li><a href="/ai-pdf-detector" class="text-brand-600 font-semibold hover:underline">AI PDF Detector</a> and <a href="/ai-resume-detector" class="text-brand-600 font-semibold hover:underline">AI Resume Detector</a>: check what a PDF's own data says about AI, with the evidence.</li>
+          <li><a href="/blog/" class="text-brand-600 font-semibold hover:underline">Guides</a> on metadata, privacy and AI labels on Instagram and YouTube.</li>
+        </ul>
+      </section>
 
       <section class="space-y-2">
         <h2 class="text-lg font-bold text-brand-900">Why it exists</h2>
@@ -91,10 +105,11 @@
       <section class="space-y-2">
         <h2 class="text-lg font-bold text-brand-900">How it works</h2>
         <ul class="list-disc list-inside text-sm text-slate-600 leading-relaxed space-y-1">
-          <li>For images and videos, your file is sent over HTTPS to our API, where <strong>ExifTool</strong>, the open-source metadata standard used by photographers and forensic analysts, reads every metadata block.</li>
+          <li>For images, videos and RAW photos, your file is sent over HTTPS to our API, where <strong>ExifTool</strong>, the open-source metadata standard used by photographers and forensic analysts, reads every metadata block.</li>
           <li>Fields related to AI generation, such as C2PA manifests, IPTC digital source type and prompt text, are flagged so you can see them at a glance.</li>
-          <li>Cleaning removes the metadata blocks and copies the image or video data unchanged. Nothing is re-encoded, so quality is identical.</li>
+          <li>Cleaning removes the metadata blocks and copies the image or video data unchanged. Nothing is re-encoded, so quality is identical. RAW photos are cleaned field by field, and the photo data is checked to be identical before the file is returned.</li>
           <li>Files are saved briefly as temporary files on our server and deleted as soon as the cleaned copy is returned.</li>
+          <li>The PDF tools work differently: your PDF is read and cleaned inside your browser and is never uploaded.</li>
         </ul>
       </section>
 
