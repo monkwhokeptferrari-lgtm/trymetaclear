@@ -11,7 +11,7 @@
   })(window,document,'script','dataLayer','GTM-PXHMQC7T');</script>
   <!-- End Google Tag Manager -->
   <title>Remove AI Metadata &amp; C2PA from Video (MP4, MOV) | TryMetaClear</title>
-  <meta name="description" content="Detect and remove hidden AI metadata, prompts, C2PA manifests and camera data from MP4, MOV and WebM videos. Free, and the video is never re-encoded.">
+  <meta name="description" content="Remove C2PA Content Credentials, AI tags, GPS, device details and dates from MP4, MOV and WebM videos. Free, no sign-up, never re-encoded.">
   <link rel="canonical" href="https://trymetaclear.com/remove-video-ai-metadata">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
@@ -22,14 +22,14 @@
   <meta property="og:site_name" content="TryMetaClear">
   <meta property="og:url" content="https://trymetaclear.com/remove-video-ai-metadata">
   <meta property="og:title" content="Remove AI Metadata &amp; C2PA from Video (MP4, MOV)">
-  <meta property="og:description" content="Strip hidden AI signatures, prompts and C2PA Content Credentials from MP4 and MOV videos without re-encoding.">
+  <meta property="og:description" content="Remove C2PA Content Credentials, AI tags, GPS, device details and dates from MP4, MOV and WebM videos. Free, no sign-up, never re-encoded.">
   <meta property="og:image" content="https://trymetaclear.com/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="TryMetaClear: detect and remove AI metadata and C2PA">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Remove AI Metadata &amp; C2PA from Video (MP4, MOV)">
-  <meta name="twitter:description" content="Strip hidden AI signatures, prompts and C2PA Content Credentials from MP4 and MOV videos without re-encoding.">
+  <meta name="twitter:description" content="Remove C2PA Content Credentials, AI tags, GPS, device details and dates from MP4, MOV and WebM videos. Free, no sign-up, never re-encoded.">
   <meta name="twitter:image" content="https://trymetaclear.com/og-image.jpg">
 
   <link rel="stylesheet" href="/assets/css/video.css">
@@ -41,70 +41,152 @@
     .custom-scrollbar::-webkit-scrollbar-thumb { background: rgba(203, 213, 225, 1); border-radius: 4px; }
   </style>
 
-  <!-- Schema.org Markup (WebApplication & FAQ Schema) -->
+  <!-- Schema.org Markup -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "TryMetaClear Video Metadata Remover",
-    "url": "https://trymetaclear.com/remove-video-ai-metadata",
-    "description": "Free tool to strip AI metadata, prompt history, and C2PA manifests from MP4 and MOV video files without re-encoding video streams.",
-    "applicationCategory": "MultimediaApplication",
-    "operatingSystem": "Any",
-    "browserRequirements": "Requires JavaScript",
-    "featureList": ["Inspect MP4, MOV and WebM container metadata", "Detect AI generator tags and C2PA manifests", "Remove metadata without re-encoding"],
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "publisher": { "@id": "https://trymetaclear.com/#organization" }
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://trymetaclear.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Remove Video AI Metadata", "item": "https://trymetaclear.com/remove-video-ai-metadata" }
-    ]
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
+    "@graph": [
       {
-        "@type": "Question",
-        "name": "What types of video files are supported?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Our tool supports MP4, QuickTime (MOV), and WebM video formats up to 100MB, scanning both standard container metadata and AI generator tags."
+        "@type": "WebApplication",
+        "@id": "https://trymetaclear.com/remove-video-ai-metadata#app",
+        "name": "TryMetaClear Video Metadata Remover",
+        "url": "https://trymetaclear.com/remove-video-ai-metadata",
+        "description": "Free online tool that scans MP4, MOV and WebM videos and removes C2PA Content Credentials, AI tool tags, GPS location, device details, recording dates and XMP data without re-encoding the video or audio.",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "featureList": [
+          "Scan MP4, MOV and WebM metadata",
+          "Flag C2PA Content Credentials and AI tool names",
+          "Remove GPS location and device details",
+          "Remove recording dates",
+          "Copy video and audio streams without re-encoding"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "isAccessibleForFree": true,
+        "image": "https://trymetaclear.com/og-image.jpg",
+        "publisher": {
+          "@id": "https://trymetaclear.com/#organization"
         }
       },
       {
-        "@type": "Question",
-        "name": "Does this tool re-encode or compress my video?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. TryMetaClear cleans container atoms directly without altering your video or audio bitstreams, meaning zero quality loss and instant processing speed."
-        }
+        "@type": "HowTo",
+        "name": "How to remove metadata from a video",
+        "totalTime": "PT1M",
+        "tool": {
+          "@type": "HowToTool",
+          "name": "TryMetaClear Video Metadata Remover"
+        },
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Add your video",
+            "text": "Click the box above and choose an MP4, MOV or WebM file up to 100 MB."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Check what it carries",
+            "text": "The scan lists every metadata field and highlights C2PA and AI tool names in red."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Clean and download",
+            "text": "Click \"Remove AI Metadata & Download\" to save a copy named cleared_ followed by your file name."
+          }
+        ]
       },
       {
-        "@type": "Question",
-        "name": "Can it remove invisible pixel watermarks like SynthID?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. This tool successfully removes metadata headers, text tags, prompt histories, and manifest atoms, but it does not alter invisible pixel-level neural watermarks."
-        }
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://trymetaclear.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Video Metadata Remover",
+            "item": "https://trymetaclear.com/remove-video-ai-metadata"
+          }
+        ]
       },
       {
-        "@type": "Question",
-        "name": "Are my uploaded video files stored on your server?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Your files are saved briefly as temporary files on our server, used only to read and clean their metadata, and deleted automatically right after processing."
-        }
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I remove AI metadata from a video?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Upload the MP4, MOV or WebM file to this tool and click Remove AI Metadata & Download. It removes C2PA Content Credentials, AI tool tags, GPS, device details and dates without re-encoding the video. Check the result at contentcredentials.org/verify."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does removing metadata re-encode or change my video?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The video and audio streams are copied exactly as they are, so the quality, resolution and sound stay identical. Only the metadata around them is removed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which video formats are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MP4, MOV (QuickTime) and WebM files up to 100 MB. For photos, use the image metadata remover; for camera RAW files, use the RAW photo metadata remover."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will this stop YouTube or TikTok labelling my video as AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It stops labels that come from C2PA metadata in the file, which matters for real footage that was mislabelled. It doesn't stop labels from your own disclosure or from a platform's AI detection, and realistic AI videos should still be disclosed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can it remove SynthID or other invisible watermarks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Invisible watermarks such as SynthID are part of the pixels, not the metadata, so no metadata remover can take them out."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it remove the GPS location from phone videos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The location your phone records in a video is removed, along with the phone model and recording date."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my video uploaded to your server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Your video is sent over an encrypted connection to our server, saved briefly as a temporary file while it's scanned and cleaned, and deleted as soon as the clean copy has been sent back. We don't keep or share your files."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I check if a video has C2PA Content Credentials?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Upload it to this tool: C2PA fields are flagged in the scan. You can also drop it into contentcredentials.org/verify, which reads Content Credentials from supported files."
+            }
+          }
+        ]
       }
     ]
   }
@@ -167,7 +249,7 @@
       Remove AI Metadata & C2PA from <span class="text-brand-500">Video Files</span>
     </h1>
     <p class="text-slate-600 text-base md:text-lg max-w-2xl mx-auto mb-8">
-      Strip hidden Sora, Runway, Pika, and Luma AI generator streams, C2PA manifests, and camera telemetry from MP4, MOV, and WebM videos without stream re-encoding.
+      Remove C2PA Content Credentials, AI tool tags, GPS location and device details from MP4, MOV and WebM videos before you post them. The video isn't re-encoded, so it looks and sounds exactly the same.
     </p>
 
     <!-- Upload Card -->
@@ -188,143 +270,163 @@
         <span>Remove AI Metadata & Download</span>
       </button>
       
-      <p class="text-xs text-slate-400 mt-4">Free. No account required. Removes metadata headers and tracking atoms.</p>
+      <p class="text-xs text-slate-400 mt-4">Free. No account required. Your video is sent over an encrypted connection to our server, cleaned, and deleted as soon as your download has been sent.</p>
     </div>
 
     <!-- Scan Results & Live Preview Container -->
     <div id="metadataResult" class="mt-6 max-w-xl mx-auto hidden text-left"></div>
 
-    <!-- Video Features Grid Section -->
-    <section class="mt-24 max-w-6xl mx-auto px-4 text-left">
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">Why Video Creators Rely on TryMetaClear</h2>
-        <p class="text-slate-600 text-base mt-2">Built for absolute privacy and lossless container cleaning on AI-generated video assets.</p>
+    <div class="max-w-3xl mx-auto text-left mt-16 space-y-12">
+
+      <div class="bg-blue-50 border border-blue-100 rounded-2xl p-6">
+        <p class="text-sm font-extrabold text-slate-900 uppercase tracking-wider mb-2">The short answer</p>
+        <p class="text-base text-slate-700 leading-relaxed"><strong>To remove AI metadata from a video, upload the MP4, MOV or WebM file above and click Remove AI Metadata &amp; Download.</strong> You get a copy without C2PA Content Credentials, AI tool tags, GPS location, device details or recording dates, and the video and audio aren't re-encoded, so it looks and sounds exactly the same. You can check the result at contentcredentials.org/verify before you post.</p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <div class="p-8 bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-md hover:border-brand-500 transition group">
-          <div class="w-12 h-12 bg-brand-500/10 text-brand-500 rounded-2xl flex items-center justify-center font-bold text-xl mb-6 group-hover:scale-110 transition-transform">🎞️</div>
-          <h3 class="text-lg font-bold text-slate-900 mb-2">Container Atom Inspection</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Deep-scans MP4 and QuickTime atoms (moov, udta, meta) to expose hidden generator signatures, prompt history, and creator tags.</p>
+      <nav class="bg-white border border-slate-200 rounded-2xl p-6" aria-label="Table of contents">
+        <p class="text-sm font-extrabold text-slate-900 uppercase tracking-wider mb-3">On this page</p>
+        <ol class="list-decimal list-inside grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2 text-sm">
+          <li><a href="#how-to-remove-metadata-from-a-video" class="text-brand-600 font-semibold hover:underline">How to remove metadata from a video</a></li>
+          <li><a href="#what-is-removed" class="text-brand-600 font-semibold hover:underline">What is removed and what stays</a></li>
+          <li><a href="#which-apps-add-ai-metadata" class="text-brand-600 font-semibold hover:underline">Which apps add AI metadata to videos</a></li>
+          <li><a href="#youtube-tiktok-instagram" class="text-brand-600 font-semibold hover:underline">AI labels on YouTube, TikTok and Instagram</a></li>
+          <li><a href="#what-it-cant-remove" class="text-brand-600 font-semibold hover:underline">What it can't remove</a></li>
+          <li><a href="#other-ways" class="text-brand-600 font-semibold hover:underline">Other ways to remove video metadata</a></li>
+          <li><a href="#video-metadata-faq" class="text-brand-600 font-semibold hover:underline">Video metadata FAQ</a></li>
+          <li><a href="#related-tools" class="text-brand-600 font-semibold hover:underline">Related tools</a></li>
+        </ol>
+      </nav>
+
+      <section class="bg-white border border-slate-200 rounded-3xl p-8 space-y-4">
+        <h2 id="how-to-remove-metadata-from-a-video" class="text-2xl font-extrabold text-slate-900">How to remove metadata from a video in 3 steps</h2>
+        <ol class="list-decimal list-inside space-y-3 text-sm text-slate-600 leading-relaxed">
+          <li><strong class="text-slate-900">Add your video:</strong> Click the box above and choose an MP4, MOV or WebM file up to 100 MB.</li>
+          <li><strong class="text-slate-900">Check what it carries:</strong> The scan lists every metadata field and highlights C2PA and AI tool names in red.</li>
+          <li><strong class="text-slate-900">Clean and download:</strong> Click "Remove AI Metadata &amp; Download" to save a copy named <code class="bg-slate-100 px-1.5 py-0.5 rounded text-xs font-semibold">cleared_</code> followed by your file name.</li>
+        </ol>
+      </section>
+
+      <section class="bg-white border border-slate-200 rounded-3xl p-8 space-y-4">
+        <h2 id="what-is-removed" class="text-2xl font-extrabold text-slate-900">What is removed and what stays</h2>
+        <p class="text-sm text-slate-600 leading-relaxed">A video file is a container: the video and audio streams sit inside it, next to blocks of metadata about who made the file, with what, when and where. The tool removes the metadata and copies the streams across untouched.</p>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left border border-slate-200 rounded-xl overflow-hidden">
+            <thead class="bg-slate-100 text-slate-900">
+              <tr><th class="p-3 font-bold">In the file</th><th class="p-3 font-bold">Example</th><th class="p-3 font-bold">Result</th></tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 text-slate-600">
+              <tr><td class="p-3 font-semibold text-slate-800">C2PA Content Credentials</td><td class="p-3">A signed record saying an AI tool made or edited the video</td><td class="p-3 font-semibold text-emerald-700">Removed</td></tr>
+              <tr><td class="p-3 font-semibold text-slate-800">AI tool names and tags</td><td class="p-3">An app or generator name written into the metadata</td><td class="p-3 font-semibold text-emerald-700">Removed</td></tr>
+              <tr><td class="p-3 font-semibold text-slate-800">GPS location</td><td class="p-3">Where a phone video was recorded</td><td class="p-3 font-semibold text-emerald-700">Removed</td></tr>
+              <tr><td class="p-3 font-semibold text-slate-800">Device and software</td><td class="p-3">Phone or camera model, editing app</td><td class="p-3 font-semibold text-emerald-700">Removed</td></tr>
+              <tr><td class="p-3 font-semibold text-slate-800">Recording date and time</td><td class="p-3">When the video was created and last changed</td><td class="p-3 font-semibold text-emerald-700">Removed (MP4/MOV dates reset to zero)</td></tr>
+              <tr><td class="p-3 font-semibold text-slate-800">XMP, titles and comments</td><td class="p-3">Editing history, descriptions, creator fields</td><td class="p-3 font-semibold text-emerald-700">Removed</td></tr>
+              <tr><td class="p-3 font-semibold text-slate-800">Video and audio streams</td><td class="p-3">The picture and the sound</td><td class="p-3 font-semibold text-brand-600">Copied unchanged, not re-encoded</td></tr>
+              <tr><td class="p-3 font-semibold text-slate-800">Technical stream details</td><td class="p-3">Codec, resolution, frame rate</td><td class="p-3 font-semibold text-brand-600">Kept: players need them</td></tr>
+            </tbody>
+          </table>
         </div>
+        <p class="text-sm text-slate-600 leading-relaxed">MP4 and MOV files are cleaned with ExifTool. WebM files are re-packaged with their tags dropped and the streams copied as they are.</p>
+      </section>
 
-        <div class="p-8 bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-md hover:border-brand-500 transition group">
-          <div class="w-12 h-12 bg-brand-500/10 text-brand-500 rounded-2xl flex items-center justify-center font-bold text-xl mb-6 group-hover:scale-110 transition-transform">🔒</div>
-          <h3 class="text-lg font-bold text-slate-900 mb-2">Lossless Stream Preservation</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Removes metadata wrappers and C2PA manifests without re-encoding video or audio codecs, ensuring 100% original video clarity.</p>
-        </div>
+      <section class="bg-white border border-slate-200 rounded-3xl p-8 space-y-4">
+        <h2 id="which-apps-add-ai-metadata" class="text-2xl font-extrabold text-slate-900">Which apps add AI metadata to videos?</h2>
+        <ul class="list-disc list-inside space-y-2 text-sm text-slate-600 leading-relaxed">
+          <li><strong class="text-slate-900">Adobe Firefly and Premiere Pro:</strong> Adobe adds Content Credentials (C2PA) to content made with its Firefly generative AI, including features powered by its video model.</li>
+          <li><strong class="text-slate-900">Google Veo:</strong> Veo videos carry Google's invisible SynthID watermark, and most also show a visible watermark. Google is also adding C2PA Content Credentials across its generative tools.</li>
+          <li><strong class="text-slate-900">OpenAI Sora:</strong> OpenAI said Sora videos carried C2PA metadata. Sora was discontinued in April 2026, but videos made with it are still around.</li>
+          <li><strong class="text-slate-900">Other generators:</strong> many tools, such as Runway, Kling, Luma and Pika, don't publish exactly what they embed. That's why scanning the actual file matters: the scan above shows what your video carries and flags any AI tool names it finds.</li>
+          <li><strong class="text-slate-900">Your phone:</strong> not AI, but just as revealing. With camera location on, phone videos record where they were filmed.</li>
+        </ul>
+      </section>
 
-        <div class="p-8 bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-md hover:border-brand-500 transition group">
-          <div class="w-12 h-12 bg-brand-500/10 text-brand-500 rounded-2xl flex items-center justify-center font-bold text-xl mb-6 group-hover:scale-110 transition-transform">🚀</div>
-          <h3 class="text-lg font-bold text-slate-900 mb-2">Lightning-Fast Processing</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">Optimized for fast uploads up to 100MB with rapid background processing so your clean files download in seconds.</p>
-        </div>
-      </div>
-    </section>
+      <section class="bg-white border border-slate-200 rounded-3xl p-8 space-y-4">
+        <h2 id="youtube-tiktok-instagram" class="text-2xl font-extrabold text-slate-900">AI labels on YouTube, TikTok and Instagram</h2>
+        <p class="text-sm text-slate-600 leading-relaxed">Platforms read C2PA metadata when you upload. <strong class="text-slate-900">YouTube</strong> adds an AI label to videos whose Content Credentials say they were made with AI, and that label can't be removed after publishing. <strong class="text-slate-900">TikTok</strong> has automatically labelled AI content carrying Content Credentials since 2024. <strong class="text-slate-900">Instagram and Facebook</strong> use similar signals for their "AI info" label.</p>
+        <p class="text-sm text-slate-600 leading-relaxed">If your video is real footage that picked up AI metadata from an editing app, removing it before you upload prevents a wrong label. If the video really is AI-generated and realistic, disclose it: platforms also detect AI without metadata, and hiding it can cost you reach or monetisation. Read more in our guides to the <a href="/blog/remove-ai-label-youtube-video" class="text-brand-600 font-semibold hover:underline">YouTube AI label</a> and the <a href="/blog/how-to-remove-ai-label-from-instagram" class="text-brand-600 font-semibold hover:underline">Instagram AI label</a>.</p>
+      </section>
 
-    <!-- Cross-Navigation Tool Hub Section -->
-    <section class="mt-24 max-w-6xl mx-auto px-4 text-center">
-      <div class="max-w-2xl mx-auto mb-12">
-        <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">Explore Other Media Strippers</h2>
-        <p class="text-slate-600 text-base mt-2">Need to clean static images or artwork instead? Switch tools below.</p>
-      </div>
+      <section class="bg-white border border-slate-200 rounded-3xl p-8 space-y-4">
+        <h2 id="what-it-cant-remove" class="text-2xl font-extrabold text-slate-900">What it can't remove</h2>
+        <ul class="list-disc list-inside space-y-2 text-sm text-slate-600 leading-relaxed">
+          <li><strong class="text-slate-900">Invisible watermarks:</strong> SynthID and similar watermarks are part of the pixels, not the metadata, and are designed to survive editing.</li>
+          <li><strong class="text-slate-900">Visible watermarks and burned-in text:</strong> logos, captions or watermarks drawn onto the picture stay.</li>
+          <li><strong class="text-slate-900">Platform detection:</strong> YouTube and others can recognise AI content from the video itself.</li>
+          <li><strong class="text-slate-900">What's on screen:</strong> street signs, landmarks or faces can still show where a video was filmed.</li>
+        </ul>
+      </section>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
-        <!-- Video Tool Card (Active State) -->
-        <div class="bg-white p-8 rounded-3xl border-2 border-brand-500 shadow-xl flex flex-col justify-between space-y-6">
-          <div class="space-y-3">
-            <span class="px-3 py-1 bg-sky-50 text-sky-600 rounded-full text-xs font-bold uppercase tracking-wider">Current Tool</span>
-            <h3 class="text-2xl font-extrabold text-slate-900">Video AI Metadata Stripper</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">Inspect MP4, MOV, and WebM container atoms and clean AI generator telemetry instantly.</p>
+      <section class="bg-white border border-slate-200 rounded-3xl p-8 space-y-4">
+        <h2 id="other-ways" class="text-2xl font-extrabold text-slate-900">Other ways to remove video metadata</h2>
+        <ul class="list-disc list-inside space-y-2 text-sm text-slate-600 leading-relaxed">
+          <li><strong class="text-slate-900">iPhone:</strong> when you share a video, tap <strong class="text-slate-900">Options</strong> at the top of the share sheet and turn off <strong class="text-slate-900">Location</strong>. This removes the location from the copy you send, but not other metadata.</li>
+          <li><strong class="text-slate-900">FFmpeg (command line):</strong> <code class="bg-slate-100 px-1.5 py-0.5 rounded text-xs">ffmpeg -i input.mp4 -map_metadata -1 -c copy output.mp4</code> copies the streams without their tags. Check the result, because what it removes depends on the format.</li>
+          <li><strong class="text-slate-900">Re-exporting from an editor:</strong> works, but re-encodes the video, which takes longer and can lower quality. Some editors also add their own metadata on export.</li>
+        </ul>
+        <p class="text-sm text-slate-600 leading-relaxed">For photos, see <a href="/blog/how-to-remove-location-from-photos" class="text-brand-600 font-semibold hover:underline">how to remove location from photos</a>.</p>
+      </section>
+
+      <section class="space-y-4">
+        <h2 id="video-metadata-faq" class="text-2xl font-extrabold text-slate-900">Video metadata FAQ</h2>
+        <div class="space-y-3">
+          <div class="bg-white p-5 rounded-2xl border border-slate-200 text-sm">
+            <h3 class="font-bold text-slate-900 mb-1">How do I remove AI metadata from a video?</h3>
+            <p class="text-slate-600">Upload the MP4, MOV or WebM file to this tool and click Remove AI Metadata &amp; Download. It removes C2PA Content Credentials, AI tool tags, GPS, device details and dates without re-encoding the video. Check the result at contentcredentials.org/verify.</p>
           </div>
-          <div>
-            <ul class="text-xs text-slate-600 space-y-2 mb-6 font-medium">
-              <li class="flex items-center gap-2">✅ Supports MP4, MOV, WebM up to 100MB</li>
-              <li class="flex items-center gap-2">✅ Lossless Atom Stripping</li>
-            </ul>
-            <div class="w-full py-3 px-4 bg-brand-600 text-white font-bold text-center rounded-xl text-sm shadow-md opacity-90 cursor-default">
-              You are here
-            </div>
+          <div class="bg-white p-5 rounded-2xl border border-slate-200 text-sm">
+            <h3 class="font-bold text-slate-900 mb-1">Does removing metadata re-encode or change my video?</h3>
+            <p class="text-slate-600">No. The video and audio streams are copied exactly as they are, so the quality, resolution and sound stay identical. Only the metadata around them is removed.</p>
           </div>
-        </div>
-
-        <!-- Image Tool Card -->
-        <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-xl flex flex-col justify-between space-y-6">
-          <div class="space-y-3">
-            <span class="px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-xs font-bold uppercase tracking-wider">Images & Artwork</span>
-            <h3 class="text-2xl font-extrabold text-slate-900">Image Metadata Remover</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">Remove prompts, EXIF, GPS and C2PA data from images. Generator-specific guides: <a href="/remove-midjourney-metadata" class="text-blue-600 font-semibold hover:underline">Midjourney</a>, <a href="/remove-dall-e-metadata" class="text-blue-600 font-semibold hover:underline">DALL-E &amp; ChatGPT</a>, <a href="/remove-c2pa-content-credentials" class="text-blue-600 font-semibold hover:underline">C2PA</a>.</p>
+          <div class="bg-white p-5 rounded-2xl border border-slate-200 text-sm">
+            <h3 class="font-bold text-slate-900 mb-1">Which video formats are supported?</h3>
+            <p class="text-slate-600">MP4, MOV (QuickTime) and WebM files up to 100 MB. For photos, use the image metadata remover; for camera RAW files, use the RAW photo metadata remover.</p>
           </div>
-          <div>
-            <ul class="text-xs text-slate-600 space-y-2 mb-6 font-medium">
-              <li class="flex items-center gap-2">✅ Supports PNG, JPG, WebP, HEIC</li>
-              <li class="flex items-center gap-2">✅ Removes C2PA manifests</li>
-            </ul>
-            <a href="/" class="block w-full py-3 px-4 bg-slate-900 hover:bg-brand-600 text-white font-bold text-center rounded-xl transition text-sm">
-              Open the image metadata remover &rarr;
-            </a>
+          <div class="bg-white p-5 rounded-2xl border border-slate-200 text-sm">
+            <h3 class="font-bold text-slate-900 mb-1">Will this stop YouTube or TikTok labelling my video as AI?</h3>
+            <p class="text-slate-600">It stops labels that come from C2PA metadata in the file, which matters for real footage that was mislabelled. It doesn't stop labels from your own disclosure or from a platform's AI detection, and realistic AI videos should still be disclosed.</p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Features & Capabilities Section (Increased Font Size) -->
-    <section class="mt-20 text-left border-t border-slate-200 pt-16">
-      <div class="max-w-3xl mx-auto space-y-12">
-        <div>
-          <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-4">Advanced Capabilities of Video AI Metadata Stripping</h2>
-          <p class="text-slate-600 text-base leading-relaxed">
-            Generative AI video platforms embed hidden data atoms, telemetry tracks, and cryptographic provenance manifests directly inside MP4, MOV, and WebM containers. Our dedicated video metadata remover parses container atoms at a binary level to strip prompt metadata and tracking signatures instantly without re-rendering your video stream.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div class="p-6 bg-white rounded-2xl border border-slate-200 shadow-sm space-y-2">
-            <h3 class="font-bold text-slate-900 text-lg flex items-center gap-2">🎞️ Container Atom Inspection</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">Deep-scans MP4 and QuickTime atoms (moov, udta, meta) to expose hidden generator signatures, prompt history, and creator tags.</p>
+          <div class="bg-white p-5 rounded-2xl border border-slate-200 text-sm">
+            <h3 class="font-bold text-slate-900 mb-1">Can it remove SynthID or other invisible watermarks?</h3>
+            <p class="text-slate-600">No. Invisible watermarks such as SynthID are part of the pixels, not the metadata, so no metadata remover can take them out.</p>
           </div>
-          <div class="p-6 bg-white rounded-2xl border border-slate-200 shadow-sm space-y-2">
-            <h3 class="font-bold text-slate-900 text-lg flex items-center gap-2">🔒 C2PA Content Credentials</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">Permanently eradicates embedded C2PA manifests and cryptographic provenance blocks to protect your publishing privacy.</p>
+          <div class="bg-white p-5 rounded-2xl border border-slate-200 text-sm">
+            <h3 class="font-bold text-slate-900 mb-1">Does it remove the GPS location from phone videos?</h3>
+            <p class="text-slate-600">Yes. The location your phone records in a video is removed, along with the phone model and recording date.</p>
           </div>
-          <div class="p-6 bg-white rounded-2xl border border-slate-200 shadow-sm space-y-2">
-            <h3 class="font-bold text-slate-900 text-lg flex items-center gap-2">⚡ Lossless Preservation</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">Removes metadata wrappers without re-encoding video or audio codecs, ensuring 100% original video clarity and file fidelity.</p>
+          <div class="bg-white p-5 rounded-2xl border border-slate-200 text-sm">
+            <h3 class="font-bold text-slate-900 mb-1">Is my video uploaded to your server?</h3>
+            <p class="text-slate-600">Yes. Your video is sent over an encrypted connection to our server, saved briefly as a temporary file while it's scanned and cleaned, and deleted as soon as the clean copy has been sent back. We don't keep or share your files.</p>
           </div>
-          <div class="p-6 bg-white rounded-2xl border border-slate-200 shadow-sm space-y-2">
-            <h3 class="font-bold text-slate-900 text-lg flex items-center gap-2">🚀 Instant Workflow</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">Optimized for fast uploads and rapid background processing. Cleaned files are generated and downloaded securely within seconds.</p>
-          </div>
-        </div>
-
-        <!-- FAQ Section (Increased Font Size) -->
-        <div class="space-y-6 pt-8 border-t border-slate-200">
-          <h2 class="text-2xl font-extrabold text-slate-900">Frequently Asked Questions (Video Metadata)</h2>
-          
-          <div class="space-y-4">
-            <div class="p-5 bg-white rounded-2xl border border-slate-200 space-y-2">
-              <h4 class="font-bold text-slate-900 text-base">What types of video files are supported?</h4>
-              <p class="text-sm text-slate-600 leading-relaxed">Our tool supports MP4, QuickTime (MOV), and WebM video formats up to 100MB, scanning both standard container metadata and AI generator tags.</p>
-            </div>
-
-            <div class="p-5 bg-white rounded-2xl border border-slate-200 space-y-2">
-              <h4 class="font-bold text-slate-900 text-base">Does this tool re-encode or compress my video?</h4>
-              <p class="text-sm text-slate-600 leading-relaxed">No. TryMetaClear cleans container atoms directly without altering your video or audio bitstreams, meaning zero quality loss and instant processing speed.</p>
-            </div>
-
-            <div class="p-5 bg-white rounded-2xl border border-slate-200 space-y-2">
-              <h4 class="font-bold text-slate-900 text-base">Can it remove invisible pixel watermarks like SynthID?</h4>
-              <p class="text-sm text-slate-600 leading-relaxed">No. This tool successfully removes metadata headers, text tags, prompt histories, and manifest atoms, but it does not alter invisible pixel-level neural watermarks.</p>
-            </div>
-
-            <div class="p-5 bg-white rounded-2xl border border-slate-200 space-y-2">
-              <h4 class="font-bold text-slate-900 text-base">Are my uploaded video files stored on your server?</h4>
-              <p class="text-sm text-slate-600 leading-relaxed">Your files are saved briefly as temporary files on our server, used only to read and clean their metadata, and deleted automatically right after processing.</p>
-            </div>
+          <div class="bg-white p-5 rounded-2xl border border-slate-200 text-sm">
+            <h3 class="font-bold text-slate-900 mb-1">How can I check if a video has C2PA Content Credentials?</h3>
+            <p class="text-slate-600">Upload it to this tool: C2PA fields are flagged in the scan. You can also drop it into contentcredentials.org/verify, which reads Content Credentials from supported files.</p>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <section class="space-y-4">
+        <h2 id="related-tools" class="text-2xl font-extrabold text-slate-900">Related tools</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <a href="/" class="block bg-white p-5 rounded-2xl border border-slate-200 hover:border-brand-600 transition">
+            <h3 class="font-bold text-slate-900 mb-1">AI Metadata &amp; EXIF Remover</h3>
+            <p class="text-sm text-slate-600">Scan and clean AI tags, C2PA, GPS and EXIF from JPG, PNG, WebP and HEIC images.</p>
+          </a>
+          <a href="/remove-metadata-from-raw-photos" class="block bg-white p-5 rounded-2xl border border-slate-200 hover:border-brand-600 transition">
+            <h3 class="font-bold text-slate-900 mb-1">RAW Photo Metadata Remover</h3>
+            <p class="text-sm text-slate-600">Remove GPS, dates, owner and serial numbers from CR2, CR3, NEF, ARW, RAF, RW2 and DNG files.</p>
+          </a>
+          <a href="/remove-c2pa-content-credentials" class="block bg-white p-5 rounded-2xl border border-slate-200 hover:border-brand-600 transition">
+            <h3 class="font-bold text-slate-900 mb-1">C2PA Content Credentials guide</h3>
+            <p class="text-sm text-slate-600">What C2PA is, who adds it and how to remove it.</p>
+          </a>
+          <a href="/blog/remove-ai-label-youtube-video" class="block bg-white p-5 rounded-2xl border border-slate-200 hover:border-brand-600 transition">
+            <h3 class="font-bold text-slate-900 mb-1">YouTube AI label guide</h3>
+            <p class="text-sm text-slate-600">Why YouTube labelled your video, and which labels you can remove.</p>
+          </a>
+        </div>
+      </section>
+
+    </div>
   </main>
 
   <!-- Global Footer (Updated Branding & Increased Font Size) -->
